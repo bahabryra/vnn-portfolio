@@ -1,7 +1,8 @@
 import { useRef, useEffect } from "react";
 import { useMediaQuery } from "react-responsive";
 import ViewFooter from "./ViewFooter";
-import avatarSvg from "../assets/svgs/avatar.svg";
+import firstPhoto from "../assets/IMG_5527.heic";
+import secondPhoto from "../assets/IMG_9104.heic";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import aboutMeAudio from "../assets/About Me - No disk.mp3";
@@ -77,15 +78,26 @@ const AboutMe = () => {
                     >
                         {" "}
                     </div>
-                    {/* Imagen estática dentro del marco */}
-                    <img
-                        src={avatarSvg}
-                        alt="avatar"
-                        className={`${
-                            isTallerThan700 ? "md:w-[14vw]" : "md:w-[20vh]"
-                        } w-16 sm:w-24 rounded-full shadow-lg`}
+                    {/* Fotos dentro del marco */}
+                    <div
+                        className={`flex ${
+                            isTallerThan700
+                                ? "md:w-[14vw] md:h-[14vw]"
+                                : "md:w-[20vh] md:h-[20vh]"
+                        } w-20 h-20 sm:w-28 sm:h-28 gap-1`}
                         ref={avatarRef}
-                    />
+                    >
+                        <img
+                            src={firstPhoto}
+                            alt="Riyad"
+                            className="min-w-0 flex-1 rounded-full object-cover shadow-lg"
+                        />
+                        <img
+                            src={secondPhoto}
+                            alt="Riyad"
+                            className="min-w-0 flex-1 rounded-full object-cover shadow-lg"
+                        />
+                    </div>
                 </div>
 
                 {/* Texto de presentación */}

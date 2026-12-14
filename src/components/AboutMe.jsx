@@ -1,6 +1,7 @@
 import { useRef, useEffect } from "react";
 import { useMediaQuery } from "react-responsive";
 import ViewFooter from "./ViewFooter";
+import avatarSvg from "../assets/svgs/avatar.svg";
 import firstPhoto from "../assets/IMG_5527.heic";
 import secondPhoto from "../assets/IMG_9104.heic";
 import gsap from "gsap";
@@ -15,7 +16,6 @@ const AboutMe = () => {
     const audioRef = useRef();
 
     const isTallerThan700 = useMediaQuery({ minHeight: 700 });
-    const isTallerThan600 = useMediaQuery({ minHeight: 700 });
 
     useEffect(() => {
         if (audioRef.current) {
@@ -66,11 +66,11 @@ const AboutMe = () => {
                 className={`flex flex-col flex-grow justify-center items-center p-4 sm:p-6 md:p-8 lg:p-12 bg-gradient-to-r from-orange-100 to-orange-200 rounded-lg shadow-lg h-full pb-20 sm:pb-36`}
             >
                 {/* Marco giratorio y avatar */}
-                <div className="relative mb-4 sm:mb-8 flex justify-center items-center">
+                <div className="relative mb-4 sm:mb-8 flex justify-center items-center gap-2 sm:gap-4">
                     {/* Marco giratorio */}
                     <div
                         ref={frameRef}
-                        className={`absolute w-24 h-24 sm:w-32 sm:h-32 ${
+                        className={`absolute left-1/2 -translate-x-1/2 w-24 h-24 sm:w-32 sm:h-32 ${
                             isTallerThan700
                                 ? "md:w-[16vw] md:h-[16vw]"
                                 : "md:w-[23vh] md:h-[23vh]"
@@ -78,26 +78,28 @@ const AboutMe = () => {
                     >
                         {" "}
                     </div>
-                    {/* Fotos dentro del marco */}
-                    <div
-                        className={`flex ${
-                            isTallerThan700
-                                ? "md:w-[14vw] md:h-[14vw]"
-                                : "md:w-[20vh] md:h-[20vh]"
-                        } w-20 h-20 sm:w-28 sm:h-28 gap-1`}
+                    <img
+                        src={firstPhoto}
+                        alt="Riyad"
+                        className={`${
+                            isTallerThan700 ? "md:w-[12vw] md:h-[12vw]" : "md:w-[18vh] md:h-[18vh]"
+                        } w-16 h-16 sm:w-24 sm:h-24 rounded-full object-cover shadow-lg`}
+                    />
+                    <img
+                        src={avatarSvg}
+                        alt="RiyadTheCoder avatar"
+                        className={`${
+                            isTallerThan700 ? "md:w-[14vw]" : "md:w-[20vh]"
+                        } w-16 sm:w-24 rounded-full shadow-lg`}
                         ref={avatarRef}
-                    >
-                        <img
-                            src={firstPhoto}
-                            alt="Riyad"
-                            className="min-w-0 flex-1 rounded-full object-cover shadow-lg"
-                        />
-                        <img
-                            src={secondPhoto}
-                            alt="Riyad"
-                            className="min-w-0 flex-1 rounded-full object-cover shadow-lg"
-                        />
-                    </div>
+                    />
+                    <img
+                        src={secondPhoto}
+                        alt="Riyad"
+                        className={`${
+                            isTallerThan700 ? "md:w-[12vw] md:h-[12vw]" : "md:w-[18vh] md:h-[18vh]"
+                        } w-16 h-16 sm:w-24 sm:h-24 rounded-full object-cover shadow-lg`}
+                    />
                 </div>
 
                 {/* Texto de presentación */}
@@ -122,7 +124,7 @@ const AboutMe = () => {
                     <p className="text-base sm:text-lg md:text-[1.5vw] mb-2 sm:mb-4 md:mb-6 leading-relaxed">
                         Skilled in <span className="text-blue-600">HTML,CSS,JS</span>,{" "}
                         <span className="text-blue-600">Python</span>,
-                        and <span className="text-blue-600">APIs</span>, I'm learning C#,C++ as well as video editing{" "}
+                        and <span className="text-blue-600">APIs</span>, I&apos;m learning C#,C++ as well as video editing{" "}
                         <span className="text-blue-600"> </span> {" "}
                         <span className="text-blue-600"> </span>.
                     </p>

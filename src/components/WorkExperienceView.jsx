@@ -100,6 +100,26 @@ const WorkExperienceView = () => {
             color: "bg-yellow-600",
             link: "https://drive.google.com/file/d/1paG2l3CuGXkXlt1lR_TQ5gXTiBZzcFIE/view?usp=sharing",
         },
+        {
+            id: 9,
+            year: "Featured Story",
+            company: "VNN - Year 2",
+            position: "Homecoming!",
+            description:
+                "I learned to check before rendering everything (you can tell becauseof the loud audio) and learn some 3d animation",
+            color: "bg-yellow-600",
+            link: "https://drive.google.com/file/d/1av2w8heqlB2rjTt9NFIu00MPXryCUzJ3/view",
+        },
+        {
+            id: 10,
+            year: "Featured Story",
+            company: "VNN - Year 2",
+            position: "Competition Story! - Eaglercraft",
+            description:
+                "I learned some more Premier Features",
+            color: "bg-yellow-600",
+            link: "https://drive.google.com/file/d/1AWt8Tt2M6wDmRf4MOuKb85TZ4y6Hhe8p/view",
+        },
     ];
 
     useGSAP(() => {

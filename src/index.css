@@ -190,6 +190,32 @@ body {
     animation: spin-slow 15s linear infinite;
 }
 
+@keyframes fire-flicker {
+    0% {
+        filter: drop-shadow(0 0 0.15rem #fde047);
+        transform: scale(0.94) rotate(-3deg);
+    }
+    50% {
+        filter: drop-shadow(0 0 0.8rem #fb923c);
+        transform: scale(1.08) rotate(3deg);
+    }
+    100% {
+        filter: drop-shadow(0 0 0.35rem #facc15);
+        transform: scale(1) rotate(-1deg);
+    }
+}
+
+.fire-channel-icon {
+    animation: fire-flicker 0.8s ease-in-out infinite alternate;
+    transform-origin: center bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fire-channel-icon {
+        animation: none;
+    }
+}
+
 .typewriter {
     width: 3ch; /* Fijar el ancho de la animación al ancho máximo del texto */
     overflow: hidden; /* Ocultar el contenido extra */

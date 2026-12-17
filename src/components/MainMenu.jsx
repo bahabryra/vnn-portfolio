@@ -12,7 +12,7 @@ import MmFooter from "./MmFooter";
 import MmFooterMobile from "./MmFooterMobile";
 import { useMediaQuery } from "react-responsive";
 import WorkExperienceChannel from "./WorkExperienceChannel";
-import React from 'react';
+import FireChannel from "./FireChannel";
 import wiiMenuMusic from "../assets/01 Wii Menu.mp3";
 
 export default function MainMenu() {
@@ -71,7 +71,7 @@ export default function MainMenu() {
                         <TechnologiesChannel />
                     </Link>
                     <Link
-                        to={"https://www.linkedin.com/in/bahabryra/"}
+                        to={"https://www.linkedin.com/in/riyad-ahmed-bahabry-1a9447421/"}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="md:w-1/4 md:p-[0.4vh]"
@@ -95,9 +95,7 @@ export default function MainMenu() {
                         />
                     </Link>
                     <Link
-                        to={
-                            "https://github.com/bahabryra/"
-                        }
+                        to={"https://teachu.nasr.studio"}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="md:w-1/4 md:p-[0.4vh]"
@@ -109,13 +107,22 @@ export default function MainMenu() {
                         />
                     </Link>
                     <Link
-                        to={"https://github.com/bahabryra/Eaglercraft-Snapshot-24w44a"}
+                        to={"https://github.com/bahabryra/vnn-portfolio/tree/main"}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="md:w-1/4 md:p-[0.4vh]"
                     >
                         <CodeChannel />
                     </Link>
+                    <a
+                        href="https://nasr.studio"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Return to NASR Studios Home"
+                        className="md:w-1/4 md:p-[0.4vh]"
+                    >
+                        <FireChannel />
+                    </a>
                     {isMdOrLarger && (
                         <>
                             <div className="md:w-1/4 md:p-[0.4vh]">
